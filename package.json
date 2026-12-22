@@ -1,0 +1,17 @@
+{
+  "name": "ChorDb",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "expo": "^58.1.5"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "typescript": "^5.5.3"
+  },
+  "private": true
+}
